@@ -1,0 +1,49 @@
+# ── Core LLM Frameworks ───────────────────────────────────────────────────────
+langchain==0.3.20
+langchain-community==0.3.10
+langchain-core>=0.3
+langchain-openai==0.3.1
+langchain-ollama
+langchain-text-splitters==0.3.6
+langchainhub
+langgraph==0.3.1
+
+# ── LlamaIndex ────────────────────────────────────────────────────────────────
+llama-index==0.10.50
+llama-index-core
+llama-index-embeddings-huggingface
+llama-index-llms-ollama
+llama-index-llms-replicate
+llama-index-readers-web
+llama-index-readers-file
+
+# ── LLM Providers ─────────────────────────────────────────────────────────────
+openai==1.65.3
+replicate
+
+# ── Embeddings ────────────────────────────────────────────────────────────────
+sentence-transformers
+huggingface-hub
+
+# ── Vector Stores ─────────────────────────────────────────────────────────────
+chromadb==0.4.22
+
+# ── PDF & Document Processing ─────────────────────────────────────────────────
+pypdf==5.3.1
+PyMuPDF==1.25.3
+
+# ── Web Scraping ──────────────────────────────────────────────────────────────
+beautifulsoup4==4.13.3
+
+# ── Image Processing ──────────────────────────────────────────────────────────
+Pillow==11.1.0
+
+# ── Tokenization ──────────────────────────────────────────────────────────────
+tiktoken==0.9.0
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+notebook
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+pydantic>=2.0
+typing-extensions>=4.5.0

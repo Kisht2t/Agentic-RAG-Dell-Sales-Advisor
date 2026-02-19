@@ -1,0 +1,17 @@
+# Virtual environments
+venv-langgraph-agent/
+
+# Vector / embedding caches
+source-code/chroma_exp2/
+source-code/hf_cache/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
